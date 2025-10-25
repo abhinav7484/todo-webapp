@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailed To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <h1>To-Do List Web App</h1>
+            <div class="task-form-card">
+                <h2>Title</h2>
+                <input type="text" id="task-title" placeholder="Enter task title" required>
+                <h2>Description</h2>
+                <textarea id="task-description" placeholder="Enter short description" required></textarea>
+                <button class="save-btn" onclick="addTask()">Save</button>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="task-list-header">
+                <span class="header-title">Title</span>
+                <span class="header-description">Description</span>
+                <span class="header-delete">Delete</span>
+            </div>
+            <ul id="task-list">
+                </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
